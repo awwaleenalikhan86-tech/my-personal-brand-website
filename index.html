@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADK Clothing Brand</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <div class="nav-links">
+
+
+            <div class="dropdown">
+                <a href="#">Men</a>
+                <div class="dropdown-content">
+                    <a href="https://www.myntra.com/tshirts-for-men" target="_blank">T-Shirts</a>
+                    <a href="https://www.ajio.com/men-jeans/c/830216001" target="_blank">Jeans</a>
+                    <a href="https://www.amazon.in/oversized-hoodies-for-men/s?k=oversized+hoodies+for+men"
+                        target="_blank">Hoodies</a>
+                    <a href="https://www.bata.com/in/men/shoes/" target="_blank">Shoes</a>
+                    <a href="https://www.myntra.com/men-accessories" target="_blank">Accessories</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <a href="#">Women</a>
+
+                <div class="dropdown-content">
+                    <a href="https://in.puma.com/in/en/pd/t7-womens-one-shoulder-long-sleeve-top/634623?search=true&swatch=13" target="_blank">Tops</a>
+                    <a href="https://www.ajio.com/women-jeans-jeggings/c/830316001?query=:relevance&classifier=intent" target="_blank">Jeans</a>
+                    <a href="https://www.amazon.in/handbags-for-women/s?k=handbags+for+women" target="_blank">Handbags</a>
+                    <a href="https://www.bata.com/in/women/shoes/" target="_blank">Shoes</a>
+                    <a href="https://www.myntra.com/women-accessories" target="_blank">Accessories</a>
+                </div>
+            </div>
+
+
+            <div class="dropdown">
+                <a href="#">Kids</a>
+
+                <div class="dropdown-content">
+                    <a href="https://www.flipkart.com/kids-t-shirts/pr?sid=clo,ank,pgi" target="_blank">T-Shirts</a>
+                    <a href="https://www.ajio.com/search/?text=shorts%20for%20kids" target="_blank">Shorts</a>
+                    <a href="https://www.bata.com/in/kids/shoes/" target="_blank">Shoes</a>
+                    <a href="https://www.myntra.com/kids-toys" target="_blank">Toys</a>
+                </div>
+            </div>
+
+
+            <div class="dropdown">
+                <a href="#">Sale</a>
+
+                <div class="dropdown-content">
+                    <a href="https://www.puma.com/in/en/sale" target="_blank">50% Off</a>
+                    <a href="https://www.ajio.com/sale" target="_blank">Trending Deals</a>
+                    <a href="https://www.myntra.com/sale" target="_blank">New Offers</a>
+                </div>
+            </div>
+
+            <!-- BRANDS -->
+            <div class="dropdown">
+                <a href="#">Brands</a>
+
+                <div class="dropdown-content">
+                    <a href="https://www.nike.com/" target="_blank">Nike</a>
+                    <a href="https://www.puma.com/" target="_blank">Puma</a>
+                    <a href="https://www.adidas.com/" target="_blank">Adidas</a>
+                    <a href="https://www.bata.com/" target="_blank">Bata</a>
+                </div>
+            </div>
+
+        </div>
+        <div class="logo">ADK</div>
+        <div class="menu-btn" onclick="toggleMenu()">⋮</div>
+
+    </div>
+
+
+    <!-- SIDE MENU -->
+    <div class="side-menu" id="menu">
+        <a href="#home" onclick="toggleMenu()">Home</a>
+        <a href="#about" onclick="toggleMenu()">About Brand</a>
+        <a href="#collection" onclick="toggleMenu()">Collection</a>
+        <a href="#values" onclick="toggleMenu()">Values</a>
+        <a href="#" onclick="openAccount()">🚹 Account</a>
+
+    </div>
+
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+
+        <button class="btn" onclick="scrollToSection('collection')">
+            Explore Collection
+        </button>
+
+
+    </section>
+
+    <!-- ABOUT BRAND -->
+    <section id="about">
+        <h2>About ADK</h2>
+        <p>
+            ADK is a modern clothing brand focused on minimal fashion,
+            premium streetwear, and clean aesthetic design. Our vision is
+            to create simple yet stylish fashion for the modern generation.
+        </p>
+    </section>
+
+    <!-- COLLECTION -->
+    <section id="collection">
+
+        <h2>Featured Collection</h2>
+
+        <div class="products-container">
+
+            <!-- PRODUCT 1 -->
+            <div class="product-card">
+                <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/687093/43/mod01/fnd/IND/fmt/png/Men's-Slim-Fit-Polo-T-shirt"
+                    alt="T-Shirt">
+
+                <h3>Classic T-Shirt</h3>
+
+                <p>Modern oversized cotton t-shirt.</p>
+
+                <button
+                    onclick="window.open('https://in.puma.com/in/en/pd/mens-slim-fit-polo-t-shirt/687093', '_blank')">
+                    View Collection
+                </button>
+            </div>
+
+            <!-- PRODUCT 2 -->
+            <div class="product-card">
+                <img src="https://image.made-in-china.com/2f0j00uByoTRPcnCqK/Custom-Mens-Heavyweight-Vintage-Washed-Zip-up-Hoodie-600-GSM-Oversize-Hoodie.jpg"
+                    alt="Hoodie">
+
+                <h3>Oversized Hoodie</h3>
+
+                <p>Premium hoodie for modern streetwear.</p>
+
+                <button
+                    onclick="window.open('https://www.amazon.in/oversized-hoodies-for-men/s?k=oversized+hoodies+for+men', '_blank')">
+                    View Collection
+                </button>
+            </div>
+
+            <!-- PRODUCT 3 -->
+            <div class="product-card">
+                <img src=https://tse3.mm.bing.net/th/id/OIP.mAPoX_x-Gq5EeuhdsF7G3wHaJQ?pid alt="Pants">
+
+                <h3>Streetwear Jeans</h3>
+
+                <p>Comfortable modern fit jeans.</p>
+
+                <button onclick="window.open('https://www.ajio.com/men-jeans/c/830216001', '_blank')">
+                    View Collection
+                </button>
+            </div>
+
+            <!-- PRODUCT 4 -->
+            <div class="product-card">
+                <img src=https://www.jockey.in/cdn/shop/files/IM33_WHITE_0103_S2.25_JKY_1.webp? alt="Shirt">
+
+                <h3>Minimal Shirt</h3>
+
+                <p>Clean and premium casual shirt.</p>
+
+
+                <button
+                    onclick="window.open('https://www.jockey.in/products/super-combed-cotton-rich-full-sleeve-knit-shirt-white-im33', '_blank')">
+                    View Collection
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- BRAND VALUES -->
+    <section id="values">
+        <h2 style="color: aliceblue;">Brand Values</h2>
+
+        <div class="skills">
+            <div class="skill">Minimal Design</div>
+            <div class="skill">Premium Quality</div>
+            <div class="skill">Modern Fashion</div>
+            <div class="skill">Comfort</div>
+            <div class="skill">Clean Style</div>
+        </div>
+    </section>
+
+
+    <!-- ACCOUNT POPUP -->
+    <div class="account-popup" id="accountPopup">
+
+        <div class="popup-box">
+
+            <span class="close-btn" onclick="closeAccount()">×</span>
+
+            <h2>Create Account</h2>
+
+            <input type="text" placeholder="Full Name">
+            <input type="email" placeholder="Email">
+            <input type="password" placeholder="Password">
+
+            <button>Create Account</button>
+
+            <p>Already have an account? Login</p>
+
+        </div>
+
+    </div>
+
+    <!-- CONTACT -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>ADK</h2>
+                <p>Minimal fashion for the modern generation.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+
+                <a href="#">Home</a>
+                <a href="#">Collection</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact</h3>
+
+                <p>Email: adkbrand@email.com</p>
+                <p>Instagram: @adkbrand</p>
+            </div>
+
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+
+                <div class="social-icons">
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-x-twitter"></i>
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 ADK Clothing Brand. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
